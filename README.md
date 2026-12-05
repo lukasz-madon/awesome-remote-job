@@ -160,6 +160,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [FoundRole](https://foundrole.com/) - AI-powered job search platform and job application tracker for knowledge workers.
   1. [freelancermap](https://www.freelancermap.com/projects/remote.html) - Freelance & contract jobs for IT experts (mostly German projects)
   1. [Golangprojects](https://www.golangprojects.com/golang-remote-jobs.html) filter -> Remote only
+  1. [Green Jobs HQ](https://greenjobshq.com/jobs/remote) - 1,100+ fully remote climate, clean-energy, and environmental roles pulled daily from employer ATS feeds; no login or paywall.
   1. [Gridnaut Recruiting](https://gridnaut.site/jobs/) - Remote contract roles in AI training, evaluation, and domain-expert work, curated from Mercor referrals.
   1. [Guru](https://www.guru.com/) - (has MANY different categories outside software)
   1. [HackerX](https://hackerx.org/jobs/)
