@@ -154,6 +154,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [devtooljobs](https//devtooljobs.com/) - GTM jobs in dev tooling companies. For remote jobs, just filter it in search and, for better results, choose the country you're located in.
   1. [Diversify Tech](https://www.diversifytech.com/job-board) - Companies are transparent about their Diversity & Inclusion efforts 
   1. [Dribbble Jobs](https://dribbble.com/jobs?location=Anywhere)
+  1. [Green Jobs HQ](https://greenjobshq.com/jobs/remote) - 11,000+ climate, renewable-energy, and sustainability roles from 640+ employers worldwide, updated daily. Filter by remote/hybrid/onsite, sector, job function, country, and salary. Includes a free no-auth MCP server (`https://mcp.greenjobshq.com`).
   1. [Drupal Jobs](https://jobs.drupal.org/home/type/telecommute-remote-3588)
   1. [hiring.lat](https://hiring.lat) — Transparent job postings for LATAM workers with remote or relocation opportunities.
   1. [Findjobit](https://findjobit.com/jobs) - Remote jobs for LATAM IT professionals.
