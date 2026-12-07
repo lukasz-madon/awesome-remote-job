@@ -150,7 +150,7 @@
   1. [Cryptocurrency Jobs](https://cryptocurrencyjobs.co/remote/) - ロケーションフィルタ -> *Remote*
   1. [CyberJobHunt.in](https://cyberjobhunt.in/) - 大手企業やスタートアップでのサイバーセキュリティ求人を探せる。
   1. [Daily Remote](https://dailyremote.com) あらゆる職種のリモート求人をフィルタして探せる！ - 閲覧・応募にはプレミアム会員登録が必要。
-  1. [devtooljobs](https//devtooljobs.com/) - 開発者向けツール企業のGTM求人。リモート求人を探すには検索でフィルタし、より良い結果のために居住国を選択する。
+  1. [devtooljobs](https://devtooljobs.com/) - 開発者向けツール企業のGTM求人。リモート求人を探すには検索でフィルタし、より良い結果のために居住国を選択する。
   1. [Diversify Tech](https://www.diversifytech.com/job-board) - 多様性とインクルージョンの取り組みを透明に開示している企業。
   1. [Dribbble Jobs](https://dribbble.com/jobs?location=Anywhere)
   1. [Drupal Jobs](https://jobs.drupal.org/home/type/telecommute-remote-3588)
@@ -184,7 +184,6 @@
   1. [remote-es/remotes](https://github.com/remote-es/remotes) - スペイン契約のフルタイムリモートワークを提供する企業のリポジトリ
   1. [thatmlopsguy/remote-pt](https://github.com/thatmlopsguy/remote-pt) - ポルトガル契約のフルタイムリモートワークを提供する企業のリポジトリ
   1. [remote-jobs](https://github.com/remoteintech/remote-jobs) - テック分野で半リモートからフルリモートフレンドリーな企業のリスト
-  1. [Remotees](https://weworkremotely.com/?utm_source=Remotees&utm_medium=Redirect&utm_campaign=Remotees)
   1. [RemoteJobs.lat](https://remotejobs.lat/) - LATAMの人々向けリモート求人
   1. [Remotive Jobs](https://remotive.com/)
   1. [Remote Works](https://remote.works-hub.com) - ソフトウェア開発のリモート求人
@@ -342,6 +341,7 @@
   1. [CodeWeavers](https://www.codeweavers.com/about/jobs) - Wineベースのオープンソースソフトウェア。
   1. [Collabora](https://www.collabora.com/careers.html) - オープンソースソフトウェアベースのコンサルティング。
   1. [ConsenSys](https://consensys.io/careers) - 世界中にオフィスと独立従業員を持つブロックチェーンソフトウェアテクノロジー企業。
+  1. [Contentsquare](https://contentsquare.com/careers/) - 分析・フィードバックツール。
   1. [Continu](https://www.continu.com/) - モダンなチーム向け継続学習ソフトウェア。
   1. [Coursera](https://careers.coursera.com/jobs/search) - オンラインコース。
   1. [CRO Metrics](https://crometrics.com/careers/) - データドリブンな実験・成長プログラム。
@@ -393,7 +393,6 @@
   1. [Help Scout](https://www.helpscout.com/company/careers/) - 心地よい顧客体験を主張するチーム向けヘルプデスク。
   1. [Heroku](https://www.heroku.com/careers) - PaaSクラウド、開発者体験を素晴らしくする。Ruby、Erlang、JavaScript、Golang、Python。
   1. [Honeybadger](https://www.honeybadger.io/) - Ruby。100%リモート。
-  1. [Hotjar](https://www.hotjar.com/careers/) - 分析・フィードバックツール。
   1. [Igalia](https://www.igalia.com/about/) - オープンソースコンサルティング。本社スペイン。
   1. [Incsub](https://incsub.com/careers/) - WordPressプロジェクトを構築するリモートチーム。
   1. [Inpsyde GmbH](https://syde.com/) - ドイツのWordPressエージェンシー。
