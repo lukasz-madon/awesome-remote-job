@@ -165,7 +165,6 @@ Une liste organisée de super ressources sur le [travail à distance](https://en
   1. [remote-es/remotes](https://github.com/remote-es/remotes) - Dépôt qui liste les entreprises proposant des emplois à temps plein en remote avec des contrats espagnols
   1. [thatmlopsguy/remote-pt](https://github.com/thatmlopsguy/remote-pt) - Dépôt qui liste les entreprises proposant des emplois à temps plein en remote avec des contrats portugais
   1. [remote-jobs](https://github.com/remoteintech/remote-jobs) - Une liste d'entreprises tech favorables au remote, de façon partielle à complète
-  1. [Remotees](https://weworkremotely.com/?utm_source=Remotees&utm_medium=Redirect&utm_campaign=Remotees)
   1. [RemoteJobs.lat](https://remotejobs.lat/) - Emplois à distance pour les personnes d'Amérique latine
   1. [Remotive Jobs](https://remotive.com/)
   1. [Remote Works](https://remote.works-hub.com) - Emplois à distance dans le développement logiciel
@@ -316,6 +315,7 @@ Une liste organisée de super ressources sur le [travail à distance](https://en
   1. [CodeWeavers](https://www.codeweavers.com/about/jobs) - Logiciel open source basé sur Wine.
   1. [Collabora](https://www.collabora.com/careers.html) - Conseil basé sur des logiciels open source.
   1. [ConsenSys](https://consensys.io/careers) - Entreprise de technologie logicielle blockchain avec des bureaux partout dans le monde, et des employés indépendants dans encore plus d'endroits.
+  1. [Contentsquare](https://contentsquare.com/careers/) - Outil d'analytics et de feedback.
   1. [Continu](https://www.continu.com/) - Logiciel d'apprentissage continu pour les équipes modernes.
   1. [Coursera](https://careers.coursera.com/jobs/search) - Cours en ligne.
   1. [CRO Metrics](https://crometrics.com/careers/) - Programmes de croissance et d'expérimentation pilotés par la donnée.
@@ -367,7 +367,6 @@ Une liste organisée de super ressources sur le [travail à distance](https://en
   1. [Help Scout](https://www.helpscout.com/company/careers/) - Un help desk pour les équipes qui tiennent à offrir une expérience client agréable.
   1. [Heroku](https://www.heroku.com/careers) - Cloud PaaS, rend l'expérience des devs géniale, Ruby, Erlang, JavaScript, Golang, Python.
   1. [Honeybadger](https://www.honeybadger.io/) - Ruby. 100 % remote.
-  1. [Hotjar](https://www.hotjar.com/careers/) - Outil d'analytics et de feedback.
   1. [Igalia](https://www.igalia.com/about/) - Conseil open source. Siège en Espagne.
   1. [Incsub](https://incsub.com/careers/) - Équipe remote qui construit des projets WordPress.
   1. [Inpsyde GmbH](https://syde.com/) - Agence WordPress en Allemagne.

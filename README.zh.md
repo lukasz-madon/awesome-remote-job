@@ -136,31 +136,40 @@
   1. [Why working from home is both awesome and horrible](https://theoatmeal.com/comics/working_home)
 
 ## 招聘网站
+  1. [Real Jobs From Anywhere](https://realjobsfromanywhere.com/) - 精选远程招聘网站，提供涵盖技术与非技术岗位的经核验远程优先职位。
   1. [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 一个提供完全不受地点限制工作的站点。站内所有职位都支持真正的全球任意地点办公。
   1. [4 Day Week](https://4dayweek.io) - 提供工作与生活更平衡的软件职位。
+  1. [4DayJob](https://4dayjob.com/) - 四天工作制与远程职位，拥有 1,500 多个灵活岗位。
+  1. [AI Dev Jobs](https://aidevboard.com) - 来自 489 家 AI 优先公司的 8,400+ AI/ML 工程职位，每日更新；可按工作方式、资历与薪资筛选，并提供 REST API 与 MCP 服务器。
   1. [Authentic Jobs](https://authenticjobs.com/?search_location=remote)
   1. [Built In](https://builtin.com/jobs/remote)
+  1. [Trabajo Remoto Chile](https://trabajoremotochile.com/) - 面向智利专业人士的远程招聘网站，提供与美国和欧洲公司合作的机会。
   1. [ClojureJobboard.com](https://clojurejobboard.com/remote-clojure-jobs.html)- Clojure 职位，筛选 -> 仅限 Remote
   1. [Crypto Jobs](https://crypto.jobs/?jobs=remote) - 面向加密货币爱好者的区块链职位。
   1. [Crypto Jobs List](https://cryptojobslist.com/remote) - 寻找和发布加密货币、比特币及区块链职位的头号招聘网站。
   1. [Cryptocurrency Jobs](https://cryptocurrencyjobs.co/remote/) - 地点筛选 -> *Remote*
   1. [CyberJobHunt.in](https://cyberjobhunt.in/) - 探索顶级公司和初创企业的网络安全职位。 
   1. [Daily Remote](https://dailyremote.com) 按角色筛选并查找远程工作！
+  1. [devtooljobs](https://devtooljobs.com/) - 面向开发者工具公司的 GTM 职位。寻找远程职位时，在搜索中筛选，并选择所在国家以获得更好结果。
   1. [Diversify Tech](https://www.diversifytech.com/job-board) - 这些公司会公开其多元化与包容性工作情况 
   1. [Dribbble Jobs](https://dribbble.com/jobs?location=Anywhere)
   1. [Drupal Jobs](https://jobs.drupal.org/home/type/telecommute-remote-3588)
   1. [hiring.lat](https://hiring.lat) — 为拉美求职者提供透明的职位发布，包含远程或搬迁机会。
   1. [Findjobit](https://findjobit.com/jobs) - 面向拉美 IT 专业人士的远程职位。
+  1. [FoundRole](https://foundrole.com/) - 面向知识工作者的 AI 求职平台与职位申请跟踪工具。
   1. [freelancermap](https://www.freelancermap.com/projects/remote.html) - 面向 IT 专家的自由职业与合同职位（主要是德国项目）
   1. [Golangprojects](https://www.golangprojects.com/golang-remote-jobs.html) 筛选 -> 仅限 Remote
+  1. [Gridnaut Recruiting](https://gridnaut.site/jobs/) - 提供 AI 训练、评估与领域专家方向的远程合同职位，精选自 Mercor 推荐。
   1. [Guru](https://www.guru.com/) - （除了软件外，还有很多其他类别）
   1. [HackerX](https://hackerx.org/jobs/)
   1. [Hasjob](https://hasjob.co/) – 地点筛选 -> "*Anywhere/Remote*"
   1. [HigherEdJobs](https://www.higheredjobs.com/search/remote.cfm) 提供远程类型筛选。
   1. [HN hiring](https://www.hnhiring.me/) – 筛选 REMOTE。
+  1. [Human Pages](https://humanpages.ai) - AI 智能体雇佣人类完成现实世界任务。
   1. [JOBBOX.io](https://landing.jobs/jobs) – 筛选 -> 仅限 Remote。
   1. [JobsCollider](https://jobscollider.com/remote-jobs) - * 来自全球 10,000 多家公司和初创企业的数以万计远程职位。 *
   1. [Jobspresso](https://jobspresso.co/) * 高质量、真实且仍在开放中的远程职位 *
+  1. [JobsByCulture](https://jobsbyculture.com/) - 以文化为先的 AI 与科技招聘网站，提供远程友好筛选、Glassdoor 评分以及 45+ 家公司的文化价值观。
   1. [JustRemote](https://justremote.co)
   1. [Larajobs](https://larajobs.com/?location=&remote=1) – 匠人式的求职连接平台
   1. [No Fluff Jobs](https://nofluffjobs.com/pl/#criteria=remote) – 筛选 -> “*remote*”
@@ -171,10 +180,10 @@
   1. [Remote Frontend Jobs](https://www.remotefrontendjobs.com/) - 专门收录远程前端职位，汇总自全球前 22 个招聘网站。
   1. [PyJobs.com](https://www.pyjobs.com/?remoteLevel[0]=1&remoteLevel[1]=2) - 面向 Python 开发者的职位
   1. [Remote Game Jobs](https://remotegamejobs.com/) - 在游戏行业寻找远程工作与人才。
+  1. [Remote Job Assistant](https://remotejobassistant.com/) - 面向非技术专业人士、重返职场的妈妈和转行者的远程职位。
   1. [remote-es/remotes](https://github.com/remote-es/remotes) - 收录提供西班牙合同全职远程工作的公司仓库
   1. [thatmlopsguy/remote-pt](https://github.com/thatmlopsguy/remote-pt) - 收录提供葡萄牙合同全职远程工作的公司仓库
   1. [remote-jobs](https://github.com/remoteintech/remote-jobs) - 一份科技行业从半远程友好到完全远程友好的公司列表
-  1. [Remotees](https://weworkremotely.com/?utm_source=Remotees&utm_medium=Redirect&utm_campaign=Remotees)
   1. [RemoteJobs.lat](https://remotejobs.lat/) - 面向拉美人群的远程职位
   1. [Remotive Jobs](https://remotive.com/)
   1. [Remote Works](https://remote.works-hub.com) - 软件开发领域的远程职位
@@ -183,10 +192,12 @@
   1. [Slasify](https://slasify.com/en) - 来自亚洲的远程技术、艺术/设计和营销机会，包含全球薪资发放服务。
   1. [Stream Native Jobs](https://streamnative.io/careers) - 向下滚动到 `Join Us`
   1. [SwissDev Jobs](https://swissdevjobs.ch/) - 筛选 -> "Remote / Work from home"
+  1. [TypeScriptJobs](https://typescriptjobs.net/) - 带远程筛选的 TypeScript 职位。
   1. [Upwork](https://www.upwork.com) - 在任意类别中寻找远程工作
   1. [Virtual Vocations](https://www.virtualvocations.com/)
   1. [Vue.js Jobs](https://vuejobs.com/) 查找全球各地的 Vue.js 职位，点击 "Remote" 标签。
   1. [Web3Jobs](https://web3.career/remote-jobs) - 远程 Web3 职位
+  1. [web3vacancy](https://web3vacancy.com) - 头号加密与 Web3 招聘网站。加密团队在此招聘，建设者在此被发现。
   1. [Wellfound](https://wellfound.com/jobs) - 初创公司职位。搜索时进入 Job Type，并选择 "Remote OK"。
   1. [We Work Remotely](https://weworkremotely.com/)
   1. [Workana](https://www.workana.com/) 西班牙语和葡萄牙语自由职业招聘网站
@@ -213,6 +224,7 @@
   1. [SlashJobs](https://slashjobs.com/) - 远程开发职位聚合器。支持 `and`/`or`/`not` 过滤、地点搜索，速度快，无需注册/登录。
   1. [tokenjobs.io](https://tokenjobs.io?remote=true) 一个 web3 职位聚合器，职位可按关键词、地点、语言和合同类型筛选。任何人都可以发布职位。
   1. [UN Talent](https://untalent.org/jobs/home-based) - 联合国及其机构的居家职位空缺。
+  1. [usdevjobs.com](https://usdevjobs.com/) - 面向美国软件、AI、数据和工程人才的实时职位聚合器。
   1. [Vollna](https://www.vollna.com/) - 顶级自由职业网站聚合器。
   1. [whoishiring.io](https://whoishiring.io/#!/search/19.41/-43.14/2/?remote=true)
 
@@ -238,6 +250,7 @@
   1. [Vermont Remote Worker Grant Program](https://thinkvermont.com/relocate/) - 在佛蒙特远程工作每年最高可获得 5,000 美元补助。每人整个项目周期内总额不超过 10,000 美元。
   1. [Remote Shoals](https://remoteshoals.com/) - 远程工作？来 Shoals 做你的工作可获得 10,000 美元。
   1. [Visto](https://visto.ai/) - 我们帮助开发者搬到加拿大，也帮助公司引进来自世界各地的开发者！
+  1. [Where Do I Move To](https://wheredoimoveto.com) - 根据 50 多项因素，为你提供个性化的城市和国家搬迁建议。
 
 ## 面试
   1. [andreis/interview](https://github.com/Olshansk/interview) - 帮你在编程面试中大放异彩所需的一切
@@ -252,6 +265,8 @@
   1. [Codility](https://www.codility.com/) - 提供赞助挑战赛的在线平台
   1. [Meetapro](https://www.meetapro.com/) - 类似 Airbnb 的模拟面试平台，聚集顶级 FAANG 面试官
   1. [Easyclimbtech](https://www.easyclimb.tech/) - 99 美元即可获得一次 FAANG 导师模拟面试，也提供免费的点对点模拟面试
+  1. [AI Interview Coach](https://em-tools.io/interview-prep) - 面向工程经理和软件工程师的语音 AI 行为面试练习。130+ 个岗位专属问题、STAR 格式评分和 3 种面试官角色。
+  1. [MianLing AI](https://mianlingai.com) - AI 驱动的实时面试助手，通过系统音频捕捉面试官问题，并在毫秒间生成专业回答。
 ## 活动
   1. [deceler8](https://sierraymar.exposure.co/decelerate-bali) - 10 天静修营
   1. [Project Getaway](https://www.projectgetaway.com/) - 30 天静修营
@@ -325,6 +340,7 @@
   1. [CodeWeavers](https://www.codeweavers.com/about/jobs) - 基于 Wine 的开源软件。
   1. [Collabora](https://www.collabora.com/careers.html) - 基于开源软件的咨询服务。
   1. [ConsenSys](https://consensys.io/careers) - 区块链软件技术公司，在世界各地设有办公室，员工分布在更多地点独立工作。
+  1. [Contentsquare](https://contentsquare.com/careers/) - 分析与反馈工具。
   1. [Continu](https://www.continu.com/) - 面向现代团队的持续学习软件。
   1. [Coursera](https://careers.coursera.com/jobs/search) - 在线课程。
   1. [CRO Metrics](https://crometrics.com/careers/) - 数据驱动的实验与增长项目。
@@ -376,7 +392,6 @@
   1. [Help Scout](https://www.helpscout.com/company/careers/) - 面向坚持提供愉悦客户体验的团队的帮助台。
   1. [Heroku](https://www.heroku.com/careers) - PaaS 云平台，让开发者体验变得很棒，Ruby、Erlang、JavaScript、Golang、Python。
   1. [Honeybadger](https://www.honeybadger.io/) - Ruby。100% 远程。
-  1. [Hotjar](https://www.hotjar.com/careers/) - 分析与反馈工具。
   1. [Igalia](https://www.igalia.com/about/) - 开源咨询公司。总部在西班牙。
   1. [Incsub](https://incsub.com/careers/) - 构建 WordPress 项目的远程团队。
   1. [Inpsyde GmbH](https://syde.com/) - 德国的 WordPress 代理公司。
@@ -384,6 +399,7 @@
   1. [Instructure](https://www.instructure.com/about/careers) - 我们打造让人更聪明的软件。
   1. [Intellum](https://www.intellum.com/) - 我们构建员工协作、绩效和学习工具。Ruby、iOS、Android、AWS、GCS。
   1. [Intevity](https://www.intevity.com/)
+  1. [Innostax Tech LLC](https://innostax.com) - 全栈软件工程合作伙伴，专注于 AI 原生托管团队和严格的开发护栏。
   1. [Intuition Machines, Inc.](https://apply.workable.com/imachines/) - Intuition Machines 专注于大规模深度学习和视觉领域机器学习。Python、JavaScript、Kubernetes、Kafka、Dask/Spark、机器学习/计算机视觉
   1. [InVision](https://www.invisionapp.com/company#jobs) - 原型设计、协作与工作流平台。
   1. [Iterative](https://iterative.notion.site/Iterative-ai-is-Hiring-852cb978129645e1906e2c9a878a4d22) - 面向团队的机器学习模型开发。全球远程
@@ -493,6 +509,7 @@
   1. [Tortuga Backpacks](https://www.tortugabackpacks.com/pages/careers) - 面向城市旅行的背包。
   1. [Transloadit](https://transloadit.com/jobs/) - 自 2009 年起由开发者为开发者打造的全球最全能文件上传与编码服务
   1. [Trello](https://trello.com/jobs)
+  1. [Tribe](https://www.tribexyz.com/careers) - 面向欧洲科技公司的嵌入式招聘。100+ 人的全远程团队，遍布欧洲。
   1. [TRM labs](https://www.trmlabs.com/careers)
   1. [Truelogic](https://www.truelogic.io/careers) - 专注于为美国公司提供拉丁美洲人才的外包公司
   1. [Tyk](https://tyk.io/current-vacancies/) - API 网关和 API 管理。使用 Go 构建，开源。
@@ -528,6 +545,7 @@
 ## 工具
 
 #### 人力资源
+  1. [Brighten](https://hellobrighten.com) - 面向远程团队的 AI 同伴认可平台——赞赏、徽章和奖励市场。
   1. [Remoteteam.com](https://gusto.com) – 为远程公司提供自动化薪资、休假、人力资源工具和合规支持。
 
 #### 沟通
@@ -535,6 +553,8 @@
   1. [Fleep](https://fleep.io/) - 面向开发团队的内部聊天与协作工具
   1. [Floobits](https://floobits.com) - 带屏幕共享的远程结对编程。可集成 Sublime、IntelliJ、Atom 等
   1. [Gather](https://www.gather.town/) - Gather 是一个视频通话空间，让多人可以并行进行各自的对话，就像现实生活中那样轻松进出这些对话。
+  1. [Hopp](https://github.com/gethopp/hopp) - 开源远程结对编程应用。
+  1. [HeyRobyn](https://heyrobyn.ai) - 原生 Mac 统一收件箱，在一个窗口中处理电子邮件、Slack 和 GitHub。使用 SwiftUI 构建，轻量高效，隐私优先。
   1. [IRCCloud](https://www.irccloud.com) – 基于浏览器且支持永久存储的 IRC 客户端。
   1. [Jitsi](https://jitsi.org) - 跨平台开源视频会议
   1. [Matrix](https://github.com/ResultadosDigitais/matrix) – Matrix 是面向分布式团队的在线开源工作场所。
@@ -570,6 +590,7 @@
   1. [gantt-online](https://gantt-online.com/) - 甘特图项目管理工具。
 
 #### 其他
+  1. [BeginThings](https://beginthings.com) - 面向远程工作者和自由职业者的 96+ 款免费生产力工具：发票生成器、二维码制作、UTM 构建器、个人链接页、简历格式化等。无需登录。
   1. [Coffitivity](https://coffitivity.com/) - Coffitivity 重现咖啡馆环境声，帮助你激发创意并更高效地工作。
   1. [Fiverr](https://www.fiverr.com/) - Fiverr 是全球最大的自由职业服务市场之一，适合精简创业者雇用远程工作者替你完成小任务。
   1. [EasyRetro](https://easyretro.io) - EasyRetro 是面向分布式团队的线上回顾看板。
@@ -579,10 +600,15 @@
   1. [Qbserve](https://qotoqot.com/qbserve/) - 时间跟踪自动化：自由职业项目跟踪、工时表、开票和实时生产力反馈（Mac）。
   1. [Miro](https://miro.com) (fka Realtime Board) - 分布式持久虚拟白板。
   1. [Timing](https://timingapp.com/?lang=en) - 面向 Mac 的自动时间与生产力跟踪。帮助你保持工作进度（远程工作时尤其重要）。如果你按小时计费，它还能确保没有任何可计费工时被漏掉（Mac）。
+  1. [SYNCDATE](https://syncdate.app) - 自动同步多个 Google 日历账户中的事件，非常适合兼顾工作与个人日程的远程工作者。
+  1. [FastTool](https://fasttool.app) - 800+ 款基于浏览器的生产力工具（JSON 格式化、正则测试、颜色工具、时区转换、会议成本计算）。无需注册，首次访问后可离线使用，适合在不同网络环境下工作。
 
 ## 法律与财务
   1. [1099 contractors](https://www.smartcapitalmind.com/what-is-a-1099-contractor.htm) – 美国公司可以将远程工作者作为这种身份进行雇佣。
+  1. [Your Tax Base](https://yourtaxbase.com/) - 面向数字游民和远程工作者的佛罗里达居民身份与税务住所服务，提供虚拟邮箱、住所声明申报以及建立免税基地的分步指导。
   1. [Transferwise](https://wise.com/gb/business/payouts) - 向远程员工付款的便捷方式。
+  1. [VerdeDesk](https://verdedesk.vercel.app/) - 用通俗英语开具葡萄牙绿色收据（recibos verdes）并管理自由职业者税务合规。专为 D8 签证持有者和外籍自由职业者打造。
+  1. [Elcano](https://elcano.tax) - 国际税务居民天数追踪工具，可标记 183 天、申根 90/180 天、英国 SRT 和美国 SPT 阈值，并导出可供审计的工作底稿。数据保留在本地，可免费开始使用。
 
 ## 其他
   1. [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) - 🏝 一份精心整理的优秀数字游民资源清单。
