@@ -534,7 +534,6 @@ Une liste organisée de super ressources sur le [travail à distance](https://en
   1. [PukkaTeam](https://pukkateam.com/) - Présence réelle de l'équipe grâce à des selfies automatisés réguliers et à des appels vidéo en un clic
   1. [Rocket.Chat](https://www.rocket.chat/) - La plateforme WebChat open source ultime.
   2. [Signal](https://signal.org/) - Chat et appels vidéo chiffrés et sécurisés.
-  1. [Skype](https://www.skype.com/) - Appels vidéo.
   1. [Slack](https://slack.com/) - Système de chat texte, voix et vidéo avec de nombreuses options d'intégration, dont [Huddles](https://slack.com/features/huddles), un système de partage d'écran HD en temps réel pour la collaboration en équipe
   1. [Talky](https://talky.io/) - Chat vidéo et partage d'écran vraiment simples pour les groupes
   1. [TeamHub](https://git.live/) - Rapports d'état et de progression en temps réel directement dans votre IDE

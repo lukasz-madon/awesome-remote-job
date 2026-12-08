@@ -543,7 +543,6 @@
   1. [PukkaTeam](https://pukkateam.com/) - 通过定期自动自拍和一键视频通话，带来真实的团队存在感
   1. [Rocket.Chat](https://www.rocket.chat/) — 终极开源 Web 聊天平台。
   2. [Signal](https://signal.org/) - 加密、安全的聊天和视频通话。
-  1. [Skype](https://www.skype.com/) – 视频通话。
   1. [Slack](https://slack.com/) – 文本、语音和视频聊天系统，拥有大量集成选项，包括 [Huddles](https://slack.com/features/huddles)，这是一个面向团队协作的实时高清屏幕共享系统
   1. [Talky](https://talky.io/) — 面向群组的极简视频聊天和屏幕共享
   1. [TeamHub](https://git.live/) — 直接在 IDE 中查看实时状态与进度报告
