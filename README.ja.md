@@ -566,7 +566,6 @@
   1. [PukkaTeam](https://pukkateam.com/) - 定期的な自動セルフィーとワンクリックビデオ通話による本物のチームプレゼンス
   1. [Rocket.Chat](https://www.rocket.chat/) — 究極のオープンソースWebチャットプラットフォーム。
   2. [Signal](https://signal.org/) - 暗号化された安全なチャット・ビデオ通話。
-  1. [Skype](https://www.skype.com/) – ビデオ通話。
   1. [Slack](https://slack.com/) – テキスト、音声、ビデオチャットシステム。チーム内コラボレーションのためのリアルタイムHD画面共有システム[Huddles](https://slack.com/features/huddles)を含む多数の統合オプションあり
   1. [Talky](https://talky.io/) — グループ向けの真にシンプルなビデオチャットと画面共有
   1. [TeamHub](https://git.live/) — IDE内で直接見るリアルタイムステータス・進捗レポート

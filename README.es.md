@@ -534,7 +534,6 @@ Una lista curada de excelentes recursos sobre [trabajo remoto](https://en.wikipe
   1. [PukkaTeam](https://pukkateam.com/) - Presencia real del equipo mediante selfies automáticas periódicas y videollamadas con un clic
   1. [Rocket.Chat](https://www.rocket.chat/) - La plataforma de WebChat open source definitiva.
   2. [Signal](https://signal.org/) - Chat y videollamadas cifradas y seguras.
-  1. [Skype](https://www.skype.com/) - Videollamadas.
   1. [Slack](https://slack.com/) - Sistema de chat de texto, voz y video con muchas opciones de integración, incluidas [Huddles](https://slack.com/features/huddles), un sistema de compartición de pantalla HD en tiempo real para colaborar en equipos
   1. [Talky](https://talky.io/) - Chat de video y compartición de pantalla realmente simples para grupos
   1. [TeamHub](https://git.live/) - Informes de estado y progreso en tiempo real directamente dentro de tu IDE
