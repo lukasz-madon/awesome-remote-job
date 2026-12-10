@@ -166,6 +166,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [Hasjob](https://hasjob.co/) – Location filter -> "*Anywhere/Remote*"
   1. [HigherEdJobs](https://www.higheredjobs.com/search/remote.cfm) has remote type filter.
   1. [HN hiring](https://www.hnhiring.me/) – Filter REMOTE.
+  1. [Human Input](https://humaninput.work/) - Remote AI training roles with the weekly pay worked out and who can apply.
   1. [Human Pages](https://humanpages.ai) - AI agents hire humans for real-world tasks.
   1. [JOBBOX.io](https://landing.jobs/jobs) – Filter -> Remote only.
   1. [JobsCollider](https://jobscollider.com/remote-jobs) - * Tens of thousands of remote jobs from over 10,000 companies and startups worldwide. *
