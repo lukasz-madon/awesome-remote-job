@@ -168,6 +168,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [HN hiring](https://www.hnhiring.me/) – Filter REMOTE.
   1. [Human Pages](https://humanpages.ai) - AI agents hire humans for real-world tasks.
   1. [JOBBOX.io](https://landing.jobs/jobs) – Filter -> Remote only.
+  1. [JobSeek](https://jobseek.one) - Remote AI & ML jobs from 95+ company ATS; free JSON API & RSS.
   1. [JobsCollider](https://jobscollider.com/remote-jobs) - * Tens of thousands of remote jobs from over 10,000 companies and startups worldwide. *
   1. [Jobspresso](https://jobspresso.co/) * High-quality remote positions that are open and legitimate *
   1. [JobsByCulture](https://jobsbyculture.com/) - Culture-first AI & tech job board with remote-friendly filters, Glassdoor ratings, and culture values for 45+ companies.
