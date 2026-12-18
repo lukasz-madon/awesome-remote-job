@@ -164,6 +164,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [Guru](https://www.guru.com/) - (has MANY different categories outside software)
   1. [HackerX](https://hackerx.org/jobs/)
   1. [Hasjob](https://hasjob.co/) – Location filter -> "*Anywhere/Remote*"
+  1. [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free Vietnam HealthTech & clinical hybrid/remote roles with MCP.
   1. [HigherEdJobs](https://www.higheredjobs.com/search/remote.cfm) has remote type filter.
   1. [HN hiring](https://www.hnhiring.me/) – Filter REMOTE.
   1. [Human Pages](https://humanpages.ai) - AI agents hire humans for real-world tasks.
