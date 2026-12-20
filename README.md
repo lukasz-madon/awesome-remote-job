@@ -211,7 +211,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [UI/UX Jobs Board](https://uiuxjobsboard.com/design-jobs/remote) - Remote jobs for UI/UX designers
   1. [EmbeddedJobs](https://embedded.jobs) — Remote job board dedicated to embedded systems engineers and developers.
   1. [Jobo](https://jobo.pl) - 100% remote-only verified jobs from Poland in IT, marketing, sales & more.
-  
+- [ZeroGhostJobs](https://www.zeroghostjobs.com/) - Direct company ATS job search (Greenhouse, Ashby, Lever, Workable) that filters >45-day ghost jobs and hidden US-only form locks, plus a [free Remote & Ghost-Job Checker](https://www.zeroghostjobs.com/tools/remote-checker).  
 
 
 ## Job boards aggregators
