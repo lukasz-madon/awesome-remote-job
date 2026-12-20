@@ -596,6 +596,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
 #### Others
   1. [BeginThings](https://beginthings.com) - 96+ free productivity tools for remote workers and freelancers: invoice generator, QR code maker, UTM builder, bio link builder, resume formatter and more. No login required.
   1. [Coffitivity](https://coffitivity.com/) - Coffitivity recreates the ambient sounds of a cafe to boost your creativity and help you work better.
+  1. [CrossTime AI](https://crosstime.mesa-nova.com/?utm_source=grok&utm_medium=github&utm_campaign=awesome_list) - Time zone converter and DST-aware meeting planner for distributed teams.
   1. [Fiverr](https://www.fiverr.com/) - Fiverr is the world's largest freelance services marketplace for lean entrepreneurs, where you can hire remote workers to do small tasks for you.
   1. [EasyRetro](https://easyretro.io) - EasyRetro is a retrospective online board for distributed teams.
   1. [Listen to Wikipedia (Hatnote)](http://listen.hatnote.com) - Listen to the sound of Wikipedia's recent changes feed.
