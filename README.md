@@ -617,6 +617,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
 
 ## Others
   1. [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) - 🏝 A curated list of awesome resources for Digital Nomads.
+  1. [awesome-paid-human-feedback](https://github.com/hitxueliang/awesome-paid-human-feedback) - Curated, MIT-licensed directory of 20 verified $0-fee remote B2B research, UX usability, and AI feedback platforms for non-coders (with open JSON/CSV dataset & CLI).
   1. [Established Remote](https://github.com/yanirs/established-remote) - A list of established remote companies
   1. [LiquidSpace](https://liquidspace.com/) - Daily & Hourly Office & Meeting Room Rental.
   1. [Nomad List](https://nomads.com/) - Compare cost and quality of living in different cities.
