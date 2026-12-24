@@ -215,6 +215,7 @@
   1. [UN Talent](https://untalent.org/jobs/home-based) - 联合国及其机构的居家职位空缺。
   1. [Vollna](https://www.vollna.com/) - 顶级自由职业网站聚合器。
   1. [whoishiring.io](https://whoishiring.io/#!/search/19.41/-43.14/2/?remote=true)
+  1. [RemoteJob](https://remotejob.work) - 专注程序员与 AI 方向的远程工作聚合平台，实时汇总国内与出海全职/兼职机会，仅保留近 30 天内有效岗位，保留原始直招链接并支持 RSS 与 Telegram 订阅。
 
 ## 住房
   1. [bedndesk](https://www.bedndesk.com/) - 西班牙马略卡岛的共享办公与共居空间
