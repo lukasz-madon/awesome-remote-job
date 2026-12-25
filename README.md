@@ -587,6 +587,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [Jira](https://www.atlassian.com/software/jira) - Issue and project tracking tool.
   1. [Notion](https://www.notion.so/) - All in one workspace to write, plan, collaborate, and get organized.
   1. [Outplanr](https://www.outplanr.com/) - Project and task management tool.
+  1. [ProjectManagementSoftware.app](https://projectmanagementsoftware.app/) - Independent directory comparing 30 commercial and open-source project management apps (Linear, Asana, Jira, ClickUp, Plane, OpenProject) with an app finder and seat cost calculator.
   1. [Pinitto.me](https://pinitto.me) - Lightweight realtime infinite virtual corkboard application (open source).
   1. [Shortcut](https://www.shortcut.com/) (fka Clubhouse) - Project management for software development teams.
   1. [Taskade](https://www.taskade.com/) - Real-time collaborative notes, checklists and outlines for teams.
