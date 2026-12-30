@@ -553,6 +553,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [Remoteteam.com](https://gusto.com) – Automated payrolls, time off, HR tools, and compliance for remote companies.
 
 #### Communication
+  1. [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer team chat with unlimited members, free external client rooms, and local AI coding agents (Claude Code, Codex, OpenCode) at zero per-seat cost.
   1. [Codeshare.io](https://codeshare.io/) – Browser-based multi-user live code sharing with optional video chat.
   1. [Fleep](https://fleep.io/) - Internal chat and collaboration tool for development teams
   1. [Floobits](https://floobits.com) - Remote pair programming with screen share. Integrates with Sublime, IntelliJ, Atom and others
