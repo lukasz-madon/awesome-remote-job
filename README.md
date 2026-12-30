@@ -38,7 +38,6 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   - [Tools](#tools)
       - [HR](#hr)
       - [Communication](#communication)
-  * [Nubo Email](https://nubo.email) - Privacy-first email and collaboration platform. Email, calendar, drive, video meetings, team chat. Organization-based pricing.
       - [Project Management](#project-management)
       - [Others](#others)
   - [Law \& Finance](#law--finance)
@@ -563,6 +562,7 @@ A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecom
   1. [Jitsi](https://jitsi.org) - Multi-platform open-source video conferencing
   1. [Matrix](https://github.com/ResultadosDigitais/matrix) – Matrix is the online open-source workplace for distributed teams.
   1. [Mumble](https://www.mumble.info/documentation/) Mumble is an open source voice chat software
+  1. [Nubo Email](https://nubo.email) - Privacy-first email and collaboration platform. Email, calendar, drive, video meetings, team chat. Organization-based pricing.
   1. [Precursor](https://precursorapp.com) - Simple prototyping & brainstorming web app with real-time collaboration.
   1. [PukkaTeam](https://pukkateam.com/) - Real team presence through regular automated selfies and one-click video calling
   1. [Rocket.Chat](https://www.rocket.chat/) — The Ultimate Open Source WebChat Platform.
